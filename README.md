@@ -230,3 +230,103 @@ Run frontend production bundle build:
 cd frontend
 npm run build
 ```
+
+---
+
+<!-- STANDARDIZED_README_V1 -->
+
+## Standardized Architecture & Project Overview
+
+### Tech Stack by Category
+| Category | Technologies & Libraries | Purpose |
+|---|---|---|
+| **Frontend Core** | react, vite, typescript | Interactive client application |
+| **UI, Styling & Charts** | tailwindcss, lucide-react | Responsive views, icons, and visualizations |
+| **Backend API** | fastapi, uvicorn, pydantic, httpx | REST/async API services and validation |
+| **Database & Cache** | sqlalchemy | Persistence, migrations, and caching |
+| **Testing & Quality** | pytest | Automated tests and static checks |
+| **DevOps & CI/CD** | deploy.yml | Automated build, test, and deployment |
+
+### UI Skeleton & Layout Architecture
+### Desktop & Workspace Skeleton
+```text
++--------------------+-------------------------------------------------------------+
+| SIDEBAR NAV        | HEADER: [ Search ] [ Filter ] [ Status ] [ Theme ]          |
+|                    +-------------------------------------------------------------+
+|  • Overview         |
+|  • Explorer         |
+|  • Analytics        |
+|  • Settings         |
+|                    |  MAIN WORKSPACE (sports-network-agent)                               |
+|                    |  • Summary KPIs & Domain Controls                           |
+|                    |  • Interactive Cards / Tables / Visuals                     |
+|                    |  • Backend / Data: Core Data & Workflows                  |
++--------------------+-------------------------------------------------------------+
+```
+
+### Project, File & Folder Structure
+```text
+sports-network-agent/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── backend/
+│   ├── app/
+│   │   ├── api/
+│   │   ├── core/
+│   │   ├── models/
+│   │   ├── schemas/
+│   │   └── main.py
+│   ├── tests/
+│   │   ├── test_invariants.py
+│   │   ├── test_phase1.py
+│   │   ├── test_phase2.py
+│   │   ├── test_phase3.py
+│   │   ├── test_phase4.py
+│   │   ├── test_phase5.py
+│   │   ├── test_phase6.py
+│   │   └── test_phase7_mapping_chat.py
+│   ├── requirements.txt
+│   └── tracknet.db
+├── docs/
+│   ├── assets/
+│   │   ├── index-BclAuN4J.js
+│   │   ├── index-CLSKBt6k.js
+│   │   ├── index-CuMfIPEI.js
+│   │   ├── index-DmNqfHhG.css
+│   │   └── index-DRwVBOMY.css
+│   ├── .nojekyll
+│   ├── 01-plans.md
+│   ├── 02-specifications.md
+│   ├── 03-ideas.md
+│   ├── 04-decisions.md
+│   ├── 05-progress.md
+│   ├── 06-ground-rules.md
+│   ├── 404.html
+│   └── index.html
+├── frontend/
+│   ├── .vite/
+│   │   └── deps/
+│   ├── src/
+│   │   ├── data/
+│   │   ├── App.tsx
+│   │   ├── index.css
+│   │   └── main.tsx
+│   ├── index.html
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── postcss.config.js
+│   ├── tailwind.config.js
+│   ├── tsconfig.json
+│   └── vite.config.ts
+├── .env.example
+├── .gitignore
+├── .nojekyll
+├── CLAUDE.md
+├── docker-compose.yml
+├── Makefile
+└── README.md
+```
+
+### Source & Repository Reference
+- **Repository:** https://github.com/kiru6006/govt-sports-goverance
